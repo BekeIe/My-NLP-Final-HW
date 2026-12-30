@@ -1,0 +1,10 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "max_text_length": 256,
+  "classifier": "LogisticRegression",
+  "C": 1.0,
+  "class_weight": "balanced",
+  "validation_macro_f1": 0.4004315685320394,
+  "test_seconds_including_encoding": 73.12364029884338
+}

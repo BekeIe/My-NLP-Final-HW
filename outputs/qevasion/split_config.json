@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "train_rows_after_cleaning": 2785,
+  "validation_rows": 663,
+  "official_test_rows": 308,
+  "group_split_column": "url",
+  "group_overlap_train_validation": 0
+}

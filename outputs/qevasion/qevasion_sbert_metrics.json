@@ -1,0 +1,39 @@
+{
+  "accuracy": 0.41233766233766234,
+  "macro_precision": 0.35343780135004815,
+  "macro_recall": 0.3865372524503387,
+  "macro_f1": 0.34605112704521934,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.2459016393442623,
+      "recall": 0.379746835443038,
+      "f1-score": 0.29850746268656714,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6544117647058824,
+      "recall": 0.4320388349514563,
+      "f1-score": 0.52046783625731,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.16,
+      "recall": 0.34782608695652173,
+      "f1-score": 0.2191780821917808,
+      "support": 23.0
+    },
+    "accuracy": 0.41233766233766234,
+    "macro avg": {
+      "precision": 0.35343780135004815,
+      "recall": 0.3865372524503387,
+      "f1-score": 0.34605112704521934,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.5127112111610665,
+      "recall": 0.41233766233766234,
+      "f1-score": 0.44103753153134945,
+      "support": 308.0
+    }
+  }
+}

@@ -1,0 +1,2 @@
+﻿model,accuracy,macro_precision,macro_recall,macro_f1
+qnli_adapted_tfidf_unigram,0.575324913051437,0.575346784109652,0.5753544599611111,0.575319776083695

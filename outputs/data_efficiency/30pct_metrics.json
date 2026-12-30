@@ -1,0 +1,51 @@
+{
+  "training_fraction": 0.3,
+  "training_samples": 5100,
+  "evaluation_samples": 5463,
+  "accuracy": 0.5720300201354567,
+  "macro_f1": 0.5714727721941812,
+  "fit_seconds": 0.10823464393615723,
+  "per_class": {
+    "entailment": {
+      "precision": 0.5709828393135725,
+      "recall": 0.5418208734270911,
+      "f1-score": 0.5560197493353589,
+      "support": 2702.0
+    },
+    "not_entailment": {
+      "precision": 0.5729561917902725,
+      "recall": 0.601593625498008,
+      "f1-score": 0.5869257950530036,
+      "support": 2761.0
+    },
+    "accuracy": 0.5720300201354567,
+    "macro avg": {
+      "precision": 0.5719695155519224,
+      "recall": 0.5717072494625495,
+      "f1-score": 0.5714727721941812,
+      "support": 5463.0
+    },
+    "weighted avg": {
+      "precision": 0.5719801715830524,
+      "recall": 0.5720300201354567,
+      "f1-score": 0.5716396637095886,
+      "support": 5463.0
+    }
+  },
+  "random_seed": 42,
+  "model": "TF-IDF unigram + LogisticRegression",
+  "tfidf": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "max_features": 100000,
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "C": 2.0,
+    "max_iter": 1500,
+    "class_weight": "balanced"
+  }
+}

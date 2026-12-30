@@ -1,0 +1,14 @@
+{
+  "dataset": "nyu-mll/glue",
+  "subset": "qnli",
+  "train_samples_used": 17000,
+  "validation_samples": 3000,
+  "evaluation_samples": 5463,
+  "evaluation_split": "validation（官方 test 无公开标签）",
+  "direct_mapping": {
+    "Clear Reply": "entailment",
+    "Ambivalent Reply": "not_entailment",
+    "Clear Non-Reply": "not_entailment"
+  },
+  "warning": "两项任务定义不同，直接迁移分数仅作为接口迁移压力测试，不代表语义等价。"
+}

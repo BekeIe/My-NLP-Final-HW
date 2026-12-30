@@ -1,0 +1,2 @@
+﻿model,accuracy,macro_precision,macro_recall,macro_f1
+qnli_majority_baseline,0.4946000366099213,0.24730001830496065,0.5,0.3309246785058175

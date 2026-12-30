@@ -1,0 +1,12 @@
+{
+  "dataset": "ailsntua/QEvasion",
+  "loaded_at": "2026-12-29 14:29:46",
+  "splits": {
+    "train": 3448,
+    "test": 308
+  },
+  "features": {
+    "train": "{'title': Value('string'), 'date': Value('string'), 'president': Value('string'), 'url': Value('string'), 'question_order': Value('int64'), 'interview_question': Value('string'), 'interview_answer': Value('string'), 'gpt3.5_summary': Value('string'), 'gpt3.5_prediction': Value('string'), 'question': Value('string'), 'annotator_id': Value('string'), 'annotator1': Value('string'), 'annotator2': Value('string'), 'annotator3': Value('string'), 'inaudible': Value('bool'), 'multiple_questions': Value('bool'), 'affirmative_questions': Value('bool'), 'index': Value('int64'), 'clarity_label': Value('string'), 'evasion_label': Value('string')}",
+    "test": "{'title': Value('string'), 'date': Value('string'), 'president': Value('string'), 'url': Value('string'), 'question_order': Value('int64'), 'interview_question': Value('string'), 'interview_answer': Value('string'), 'gpt3.5_summary': Value('string'), 'gpt3.5_prediction': Value('string'), 'question': Value('string'), 'annotator_id': Value('string'), 'annotator1': Value('string'), 'annotator2': Value('string'), 'annotator3': Value('string'), 'inaudible': Value('bool'), 'multiple_questions': Value('bool'), 'affirmative_questions': Value('bool'), 'index': Value('int64'), 'clarity_label': Value('string'), 'evasion_label': Value('string')}"
+  }
+}

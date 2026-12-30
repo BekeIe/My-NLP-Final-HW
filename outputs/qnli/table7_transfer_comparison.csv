@@ -1,0 +1,4 @@
+﻿setting,accuracy,macro_f1,note
+majority_baseline,0.4946000366099213,0.3309246785058175,始终预测 QNLI 训练集中数量最多的类别
+direct_transfer,0.5068643602416255,0.4465832329330861,跨标签体系启发式映射，解释时需谨慎
+adapted_training,0.575324913051437,0.575319776083695,QNLI TF-IDF+LR，变体=unigram

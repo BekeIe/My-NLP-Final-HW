@@ -1,0 +1,3 @@
+﻿variant,ngram_range,validation_macro_f1,fit_seconds,class_weight,max_features,C
+unigram,"(1, 1)",0.48256791985888275,0.865105390548706,balanced,100000,2.0
+unigram_bigram,"(1, 2)",0.4820047215823325,3.4784746170043945,balanced,100000,2.0

@@ -1,0 +1,80 @@
+{
+  "train": {
+    "rows": 3448,
+    "columns": [
+      "question",
+      "interview_answer",
+      "clarity_label",
+      "evasion_label",
+      "president",
+      "title",
+      "date",
+      "url"
+    ],
+    "dtypes": {
+      "question": "str",
+      "interview_answer": "str",
+      "clarity_label": "str",
+      "evasion_label": "str",
+      "president": "str",
+      "title": "str",
+      "date": "str",
+      "url": "str"
+    },
+    "missing_ratio": {
+      "question": 0.0,
+      "interview_answer": 0.0,
+      "clarity_label": 0.0,
+      "evasion_label": 0.0,
+      "president": 0.0,
+      "title": 0.0,
+      "date": 0.0,
+      "url": 0.0
+    },
+    "duplicate_rows": 32,
+    "empty_question": 0,
+    "empty_answer": 0,
+    "missing_required_rows": 0,
+    "empty_required_text_rows": 0,
+    "invalid_required_rows": 0
+  },
+  "test": {
+    "rows": 308,
+    "columns": [
+      "question",
+      "interview_answer",
+      "clarity_label",
+      "evasion_label",
+      "president",
+      "title",
+      "date",
+      "url"
+    ],
+    "dtypes": {
+      "question": "str",
+      "interview_answer": "str",
+      "clarity_label": "str",
+      "evasion_label": "str",
+      "president": "str",
+      "title": "str",
+      "date": "str",
+      "url": "str"
+    },
+    "missing_ratio": {
+      "question": 0.0,
+      "interview_answer": 0.0,
+      "clarity_label": 0.0,
+      "evasion_label": 0.0,
+      "president": 1.0,
+      "title": 1.0,
+      "date": 1.0,
+      "url": 0.0
+    },
+    "duplicate_rows": 0,
+    "empty_question": 0,
+    "empty_answer": 0,
+    "missing_required_rows": 0,
+    "empty_required_text_rows": 0,
+    "invalid_required_rows": 0
+  }
+}

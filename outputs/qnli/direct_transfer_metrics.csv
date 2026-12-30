@@ -1,0 +1,2 @@
+﻿model,accuracy,macro_precision,macro_recall,macro_f1
+direct_transfer,0.5068643602416255,0.5058057736822227,0.5033586802108571,0.4465832329330861

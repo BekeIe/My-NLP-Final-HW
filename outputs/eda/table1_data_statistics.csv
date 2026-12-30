@@ -1,0 +1,5 @@
+﻿split,samples,missing_samples_before_filter,mean_question_length_words,mean_answer_length_words
+train,3448,0,14.462006960556845,293.57221577726216
+test,308,0,15.25974025974026,326.3084415584416
+迁移数据-train,20000,0,9.9188,26.38365
+迁移数据-validation（评估集）,5463,0,10.043382756727073,27.58813838550247

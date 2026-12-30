@@ -1,0 +1,23 @@
+{
+  "raw_train_labels": {
+    "Ambivalent": 2040,
+    "Clear Reply": 1052,
+    "Clear Non-Reply": 356
+  },
+  "raw_test_labels": {
+    "Ambivalent": 206,
+    "Clear Reply": 79,
+    "Clear Non-Reply": 23
+  },
+  "unmapped_labels": [],
+  "mapped_train_labels": {
+    "Ambivalent Reply": 2040,
+    "Clear Reply": 1052,
+    "Clear Non-Reply": 356
+  },
+  "mapped_test_labels": {
+    "Ambivalent Reply": 206,
+    "Clear Reply": 79,
+    "Clear Non-Reply": 23
+  }
+}

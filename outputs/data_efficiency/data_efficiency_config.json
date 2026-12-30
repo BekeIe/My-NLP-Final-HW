@@ -1,0 +1,24 @@
+{
+  "dataset": "nyu-mll/glue",
+  "subset": "qnli",
+  "seed": 42,
+  "max_qnli_train_before_split": 20000,
+  "fit_pool_samples": 17000,
+  "internal_validation_samples": 3000,
+  "evaluation_samples": 5463,
+  "evaluation_split": "official validation (labeled); same evaluation set for all fractions",
+  "fractions": [
+    0.1,
+    0.3,
+    1.0
+  ],
+  "nested_subsets": true,
+  "model": "TF-IDF unigram + LogisticRegression",
+  "selection_basis": "原实验 qnli_adapted_tfidf_comparison.csv 中 unigram validation Macro-F1 高于 unigram+bigram",
+  "limitations": [
+    "QNLI 与 QEvasion 的任务标签语义不同；本扩展只分析 QNLI 适配训练的数据效率。",
+    "本实验固定随机种子并使用单次抽样，未报告多随机种子均值和标准差。",
+    "官方 QNLI test 在当前数据版本中没有公开标签，因此使用有标签 validation 作为固定评估集。"
+  ],
+  "runtime_seconds": 6.157583951950073
+}

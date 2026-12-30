@@ -1,0 +1,2 @@
+﻿model,accuracy,macro_precision,macro_recall,macro_f1
+qevasion_tfidf_unigram,0.4967532467532468,0.3717031081478576,0.3794476118214703,0.37364194232606335
